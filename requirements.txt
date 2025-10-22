@@ -1,0 +1,20 @@
+# --- Streamlit & Web App ---
+streamlit
+streamlit-autorefresh
+
+# --- Data & Time ---
+pandas
+numpy
+ccxt
+
+# --- Plotting ---
+plotly
+
+# --- News & NLP ---
+feedparser
+nltk
+
+# --- Machine Learning Models ---
+scikit-learn
+statsmodels
+pmdarima
